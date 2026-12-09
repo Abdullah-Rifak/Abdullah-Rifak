@@ -1,59 +1,58 @@
-# 👋 Hi, I'm Abdullah Rifak!
+# Hi, I'm Abdullah Rifak 👋
 
-Aspiring full-stack and mobile developer, passionate about creating impactful technology with modern tools. I thrive in collaborative environments, love learning new frameworks, and am actively seeking opportunities to grow.
-
----
-
-## 🧑‍💻 About Me
-
-- 🚀 Energized by problem-solving and building practical solutions that matter.
-- 🎯 Committed to continuous learning: Currently upskilling in the **MERN stack, Next.js, Tailwind CSS, C#, ASP.NET, and NestJS**.
-- 🤝 Strong team player with hands-on experience contributing to group projects and open-source collaborations.
+Full-stack software engineer (Software Engineering undergrad at SLIIT, Sri Lanka) with real
+production experience building ERP modules in a microservices architecture. I'm looking for
+associate / junior software engineer roles where I can own features end to end.
 
 ---
 
-## 🛠️ Skills & Technologies
+## Experience
 
-- **Languages:** JavaScript, TypeScript, C#, Java, Kotlin, PHP, HTML, CSS, MySQL, MongoDB
-- **Frameworks/Libraries:** React.js, Next.js, Node.js, Express.js, **NestJS**, Tailwind CSS, ASP.NET
-- **Tools & Platforms:** Git, GitHub, VS Code, Visual Studio, Android Studio, Postman
-- **Dev Practices:** RESTful API design, Responsive UI, Agile Scrum, Automated Testing
-
----
-
-## 🌟 Featured Projects
-
-- **[CRM Lead Management System](https://github.com/Abdullah-Rifak/crm-take-home-assessment):**
-  Full-stack app using React, **NestJS**, and MongoDB – features authentication, lead tracking, analytics dashboard.
-- **[Event Management System](https://github.com/Abdullah-Rifak/online-event-management):**
-  Java (MVC) dynamic web app for managing events, tailored to diverse roles and workflows.
-- **[Smart Campus Operations Hub](https://github.com/Dharana418/PAF-Smart-Campus-Operations-Hub):**
-  Collaborative project improving campus management through integrated operation modules.
-- **[ecoHarvest (Frontend & Backend)](https://github.com/NivakaranS/ecoHarvest-Frontend):**
-  Sustainable agriculture platform; built scalable UIs and robust APIs with team.
-- **[Automatic Timetable Generator](https://github.com/Dharana418/Automatic-TimeTable-Generator-ITPM):**
-  Group-developed JavaScript app automating academic scheduling.
-- **[More on my GitHub!](https://github.com/Abdullah-Rifak?tab=repositories)**
+**Full Stack Developer Intern: iTeq Solution Center**
+- Owned the **Fleet Management module** of *iManage360*, a multi-service ERP platform
+- Built features across the stack with Next.js, Node.js/Express, TypeScript, Sequelize, MySQL
+- Worked in a microservices architecture alongside other module teams
+- Documented REST APIs with Swagger/OpenAPI
+- <add 1-2 measurable outcomes: e.g. number of screens/endpoints delivered, bugs resolved, workflow improved>
 
 ---
 
-## 🎯 Goals
+## Tech Stack
 
-- 🎓 Earn an internship in full-stack, web, or mobile engineering.
-- 💻 Leverage my tech and teamwork skills to contribute to real-world products.
-- 📚 Keep learning, keep building, and always stay curious.
+**Core (what I use daily):** TypeScript, JavaScript, React, Next.js, Node.js, Express.js, Tailwind CSS, MySQL, Sequelize
 
----
+**Also built with:** NestJS, MongoDB, Java (MVC)
 
-## 📬 Let's Connect!
+**Tools:** Git, GitHub, Postman, Swagger/OpenAPI, VS Code
 
-- 📧 Email: [Abdullahrifak522@gmail.com](mailto:Abdullahrifak522@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/abdullah-abdullah-61a271279](https://www.linkedin.com/in/abdullah-abdullah-61a271279)
+**Practices:** REST API design, microservices, Agile/Scrum, responsive UI
 
 ---
 
-_Thanks for visiting my profile! Let’s build something great together._
+## Selected Projects
 
-<!--
-**Abdullah-Rifak/Abdullah-Rifak** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
--->
+- **[CRM Lead Management System](https://github.com/Abdullah-Rifak/crm-take-home-assessment)**
+  React + NestJS + MongoDB. Auth, lead tracking, analytics dashboard.
+- **[ecoHarvest](https://github.com/NivakaranS/ecoHarvest-Frontend)**
+  Sustainable agriculture platform built with a team: frontend and backend APIs.
+- **[Smart Campus Operations Hub](https://github.com/Dharana418/PAF-Smart-Campus-Operations-Hub)**
+  Team project integrating campus operation modules.
+- **[Automatic Timetable Generator](https://github.com/Dharana418/Automatic-TimeTable-Generator-ITPM)**
+  Automates academic scheduling.
+- **[Event Management System](https://github.com/Abdullah-Rifak/online-event-management)**
+  Java MVC web app with role-based workflows.
+
+More: [github.com/Abdullah-Rifak](https://github.com/Abdullah-Rifak?tab=repositories) · [Portfolio](https://portfolio-nu-seven-vh7vz0gjz3.vercel.app)
+
+---
+
+## Currently
+
+- Final-year project: explainable hate speech detection for Singlish and Tamil-English code-mixed text
+- Open to associate / junior software engineer roles
+
+---
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/abdullah-abdullah-61a271279) · [Email](mailto:Abdullahrifak522@gmail.com) · [Portfolio](https://portfolio-nu-seven-vh7vz0gjz3.vercel.app)
